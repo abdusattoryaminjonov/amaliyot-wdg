@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/am_widget_bg"
+    android:orientation="vertical"
+    android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="24dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <FrameLayout android:layout_width="22dp" android:layout_height="22dp" android:background="@drawable/am_icbg_attendance">
+            <ImageView android:layout_width="13dp" android:layout_height="13dp" android:layout_gravity="center" android:src="@drawable/am_ic_attendance" />
+        </FrameLayout>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp"
+            android:text="Davomat" android:textColor="#A7F3D0" android:textSize="11.5sp" android:textStyle="bold" android:maxLines="1" />
+        <ImageView android:id="@+id/btn_refresh" android:layout_width="24dp" android:layout_height="24dp" android:padding="5dp" android:src="@drawable/am_ic_refresh" />
+    </LinearLayout>
+    <TextView android:id="@+id/hero_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:text="—" android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold" android:fontFamily="sans-serif-condensed" android:maxLines="1" android:includeFontPadding="false" />
+    <TextView android:id="@+id/hero_delta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="#10B981" android:textSize="10.5sp" android:textStyle="bold" android:maxLines="1" />
+    <ImageView android:id="@+id/chart" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginTop="6dp" android:scaleType="fitXY" />
+    <TextView android:id="@+id/updated" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+        android:textColor="#8A97AD" android:textSize="9.5sp" android:maxLines="1" />
+</LinearLayout>

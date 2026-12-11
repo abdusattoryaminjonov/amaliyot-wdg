@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/am_widget_bg"
+    android:orientation="vertical"
+    android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="30dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <FrameLayout android:layout_width="24dp" android:layout_height="24dp" android:background="@drawable/am_icbg_logo">
+            <ImageView android:layout_width="15dp" android:layout_height="15dp" android:layout_gravity="center" android:src="@drawable/am_ic_logo" />
+        </FrameLayout>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp"
+            android:text="Amaliyot" android:textColor="#F1F5F9" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" />
+        <TextView android:id="@+id/updated" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#8A97AD" android:textSize="10.5sp" android:maxLines="1" />
+        <ImageView android:id="@+id/btn_refresh" android:layout_width="30dp" android:layout_height="30dp" android:padding="7dp" android:src="@drawable/am_ic_refresh" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+        android:background="@drawable/am_hero_bg" android:gravity="center_vertical" android:orientation="horizontal" android:padding="10dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <ImageView android:layout_width="13dp" android:layout_height="13dp" android:src="@drawable/am_ic_attendance" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                    android:text="Bugungi davomat" android:textColor="#A7F3D0" android:textSize="10.5sp" />
+            </LinearLayout>
+            <TextView android:id="@+id/hero_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"
+                android:text="—" android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold" android:fontFamily="sans-serif-condensed" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:id="@+id/hero_delta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#10B981" android:textSize="10.5sp" android:textStyle="bold" android:maxLines="1" />
+            <TextView android:id="@+id/hero_sub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="1dp" android:textColor="#8A97AD" android:textSize="10sp" android:maxLines="1" />
+        </LinearLayout>
+        <ImageView android:id="@+id/chart" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+            android:layout_marginStart="12dp" android:scaleType="fitXY" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <LinearLayout style="@style/AmTile">
+                <FrameLayout android:layout_width="30dp" android:layout_height="30dp" android:background="@drawable/am_icbg_students">
+                    <ImageView android:layout_width="17dp" android:layout_height="17dp" android:layout_gravity="center" android:src="@drawable/am_ic_students" />
+                </FrameLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="7dp" android:orientation="vertical">
+                    <TextView android:id="@+id/val_students" style="@style/AmValue" />
+                    <TextView style="@style/AmLabel" android:text="Talabalar" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout style="@style/AmTile" android:layout_marginStart="6dp">
+                <FrameLayout android:layout_width="30dp" android:layout_height="30dp" android:background="@drawable/am_icbg_groups">
+                    <ImageView android:layout_width="17dp" android:layout_height="17dp" android:layout_gravity="center" android:src="@drawable/am_ic_groups" />
+                </FrameLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="7dp" android:orientation="vertical">
+                    <TextView android:id="@+id/val_groups" style="@style/AmValue" />
+                    <TextView style="@style/AmLabel" android:text="Guruhlar" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout style="@style/AmTile" android:layout_marginStart="6dp">
+                <FrameLayout android:layout_width="30dp" android:layout_height="30dp" android:background="@drawable/am_icbg_internships">
+                    <ImageView android:layout_width="17dp" android:layout_height="17dp" android:layout_gravity="center" android:src="@drawable/am_ic_internships" />
+                </FrameLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="7dp" android:orientation="vertical">
+                    <TextView android:id="@+id/val_internships" style="@style/AmValue" />
+                    <TextView style="@style/AmLabel" android:text="Amaliyotlar" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:layout_marginTop="6dp">
+            <LinearLayout style="@style/AmTile">
+                <FrameLayout android:layout_width="30dp" android:layout_height="30dp" android:background="@drawable/am_icbg_companies">
+                    <ImageView android:layout_width="17dp" android:layout_height="17dp" android:layout_gravity="center" android:src="@drawable/am_ic_companies" />
+                </FrameLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="7dp" android:orientation="vertical">
+                    <TextView android:id="@+id/val_companies" style="@style/AmValue" />
+                    <TextView style="@style/AmLabel" android:text="Amaliyot joylari" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout style="@style/AmTile" android:layout_marginStart="6dp">
+                <FrameLayout android:layout_width="30dp" android:layout_height="30dp" android:background="@drawable/am_icbg_submissions">
+                    <ImageView android:layout_width="17dp" android:layout_height="17dp" android:layout_gravity="center" android:src="@drawable/am_ic_submissions" />
+                </FrameLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="7dp" android:orientation="vertical">
+                    <TextView android:id="@+id/val_submissions" style="@style/AmValue" />
+                    <TextView style="@style/AmLabel" android:text="Topshiriqlar" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout style="@style/AmTile" android:layout_marginStart="6dp">
+                <FrameLayout android:layout_width="30dp" android:layout_height="30dp" android:background="@drawable/am_icbg_risk">
+                    <ImageView android:layout_width="17dp" android:layout_height="17dp" android:layout_gravity="center" android:src="@drawable/am_ic_risk" />
+                </FrameLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="7dp" android:orientation="vertical">
+                    <TextView android:id="@+id/val_risk" style="@style/AmValue" />
+                    <TextView style="@style/AmLabel" android:text="Xavf guruhi" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/am_ic_risk" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+            android:text="Xavf ulushi" android:textColor="#8A97AD" android:textSize="10.5sp" />
+        <ProgressBar android:id="@+id/risk_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="0dp" android:layout_height="7dp"
+            android:layout_weight="1" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" android:max="1000" android:progress="0"
+            android:progressDrawable="@drawable/am_progress_risk" />
+        <TextView android:id="@+id/risk_pct" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#F59E0B" android:textSize="11sp" android:textStyle="bold" android:text="—" />
+    </LinearLayout>
+</LinearLayout>
