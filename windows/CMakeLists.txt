@@ -106,3 +106,10 @@ install(DIRECTORY "${PROJECT_BUILD_DIR}/${FLUTTER_ASSET_DIR_NAME}"
 install(FILES "${AOT_LIBRARY}" DESTINATION "${INSTALL_BUNDLE_DATA_DIR}"
   CONFIGURATIONS Profile;Release
   COMPONENT Runtime)
+
+# Visual C++ runtime DLL'lari (msvcp140.dll, vcruntime140.dll, vcruntime140_1.dll)
+# .exe yoniga qo'shiladi — shunda Visual C++ Redistributable o'rnatilmagan
+# kompyuterlarda ham ilova ishga tushadi.
+set(CMAKE_INSTALL_SYSTEM_RUNTIME_DESTINATION ".")
+set(CMAKE_INSTALL_UCRT_LIBRARIES FALSE)
+include(InstallRequiredSystemLibraries)
